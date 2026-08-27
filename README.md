@@ -21,7 +21,7 @@ ReviewFit에서는 OliveYoung 리뷰를 직접 수집하고 Musinsa·Coupang 외
 
 ### 3. [Gemma4 T17 RAG](https://github.com/gusn9719/gemma4-t17-rag-finetuning)
 
-Tennant T17 영문 서비스 매뉴얼을 바탕으로 학습·평가용 QA 데이터셋을 직접 구성하고, Gemma4 fine-tuning과 RAG 기반 기술문서 질의응답을 실험한 과제 프로젝트입니다.
+Tennant T17 영문 서비스 매뉴얼을 바탕으로 학습·평가용 QA 데이터셋을 구성하고, Gemma4 fine-tuning과 RAG 기반 기술문서 질의응답을 실험한 과제 프로젝트입니다.
 
 데이터 분리와 검증, 검색·답변 평가와 실패 분석까지 전체 과정을 기록했습니다.
 
